@@ -13,7 +13,8 @@ import com.example.data.model.Purchase
 import com.example.data.model.SavedSeries
 import com.example.data.model.Series
 import com.example.data.model.TopUpPackage
-import com.example.data.model.TopUpRequest
+ import com.google.firebase.auth.ktx.auth
+
 import com.example.data.model.UiState
 import com.example.data.model.UserProfile
 import com.example.data.model.WalletTransaction
